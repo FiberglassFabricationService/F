@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Fiberglass Ladders - photo 2 placeholder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1976C8"/><stop offset="1" stop-color="#2BB3A3"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="688.0" cy="84.00000000000001" r="204.00000000000003" fill="#fff" fill-opacity=".06"/><circle cx="80.0" cy="570.0" r="180.0" fill="#fff" fill-opacity=".06"/>
+<g transform="translate(30.0 24.5) scale(3.3)"><path d="M62 126L88 24M138 126L112 24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 98h56M78 72h44M84 46h32" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 130h36M120 130h36" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="0" y="536" width="800" height="64" fill="#000" fill-opacity=".28"/>
+<text x="28" y="576" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#fff">Fiberglass Ladders - photo 2</text>
+<text x="772" y="576" text-anchor="end" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#fff" fill-opacity=".8">Placeholder - replace with your photo</text>
+</svg>

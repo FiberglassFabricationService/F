@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Skylights and Sheets placeholder">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2E5C"/><stop offset="1" stop-color="#1976C8"/></linearGradient></defs>
+<rect width="1200" height="560" fill="url(#g)"/>
+<circle cx="1050" cy="80" r="260" fill="#fff" fill-opacity=".06"/><circle cx="120" cy="560" r="200" fill="#fff" fill-opacity=".06"/>
+<g transform="translate(640 60) scale(2.8)"><path d="M30 120l25-60h90l25 60z" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M70 120l18-60M110 120l18-60" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="165" cy="30" r="14" fill="#fff" fill-opacity=".92"/></g>
+<text x="70" y="270" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#fff">Skylights and Sheets</text>
+<text x="70" y="324" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="26" fill="#fff" fill-opacity=".85">Daylight and weather protection that never rusts</text>
+<text x="70" y="520" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="18" fill="#fff" fill-opacity=".7">Placeholder - replace with your photo</text>
+</svg>
